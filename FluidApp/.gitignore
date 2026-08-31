@@ -1,0 +1,15 @@
+*.iml
+../.gradle
+/local.properties
+/FluidApp/.idea/caches
+/FluidApp/.idea/libraries
+/FluidApp/.idea/modules.xml
+/FluidApp/.idea/workspace.xml
+/FluidApp/.idea/navEditor.xml
+/FluidApp/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
